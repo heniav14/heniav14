@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧑🏾‍💻 Aspiring full-stack developer building web apps with React, Express, PostgreSQL, and Docker.<br><br>👨🏾‍🎓 Senior at Southwest Minnesota State University (Marshall, MN), majoring in Computer Science and minoring in Data Science.<br><br>🏆 Competed in programming competitions like ICPC and Digi-Key.<br><br>📊 Machine Learning enthusiast — built projects using linear/logistic regression, LDA, QDA, and clustering.<br><br>🛠️ Former IT Helpdesk Technician — wrote PowerShell scripts to automate workflows.<br><br>🌐 Replicated a campus network domain using 3 Optiplexes, a MikroTik router, FreeRADIUS, Active Directory, and SCCM.
+🧑🏾‍💻 Aspiring full-stack developer building web apps with React, Express, PostgreSQL, and Docker.<br><br>👨🏾‍🎓 Senior at Southwest Minnesota State University (Marshall, MN), majoring in Computer Science and minoring in Data Science.<br><br>🏆 Competed in programming competitions like ICPC and Digi-Key.<br><br>📊 Machine Learning enthusiast — built projects using linear/logistic regression, LDA, QDA, and clustering.<br><br>🛠️ IT Helpdesk Technician — wrote PowerShell scripts to automate workflows.<br><br>🌐 Replicated a campus network domain using 3 Optiplexes, a MikroTik router, FreeRADIUS, Active Directory, and SCCM.
 
 
 ## 🌐 Socials:
